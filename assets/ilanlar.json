@@ -22,7 +22,7 @@
     "sertifika_ipucu": [],
     "iller": [],
     "en_erken_dogum_yili": null,
-    "kpss_disi": true,
+    "kpss_disi": false,
     "bolum_sarti": false,
     "bicim": null
   },
@@ -76,7 +76,7 @@
     "sertifika_ipucu": [],
     "iller": [],
     "en_erken_dogum_yili": null,
-    "kpss_disi": true,
+    "kpss_disi": false,
     "bolum_sarti": false,
     "bicim": null
   },
