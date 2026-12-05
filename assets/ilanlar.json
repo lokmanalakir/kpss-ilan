@@ -69,7 +69,8 @@
     "bolum_sarti": true,
     "bicim": "C",
     "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
+      "İş deneyimi şartı olabilir",
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -207,7 +208,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -259,7 +261,9 @@
     "kpss_turu": "P94",
     "taban_puan": 70.0,
     "cinsiyet_sarti": "farketmez",
-    "sertifika_sartlari": [],
+    "sertifika_sartlari": [
+      "Sürücü belgesi (B)"
+    ],
     "il": null,
     "nitelik_metni": "1 Zabıta Memuru GİH 11 1 -Ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri, Kimya Teknolojisi alanlarının herhangi birindenmezunolmak. -Enaz(B)sınıfısürücübelgesinesahipolmak. Kadın/Erkek P94 70",
     "basvuru_baslangic": "2027-01-06",
@@ -276,10 +280,12 @@
     "iller": [],
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
-    "bolum_sarti": false,
+    "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak",
+      "PDF metni düzensiz okundu, şartları resmî ilandan oku"
     ]
   },
   {
@@ -495,7 +501,8 @@
     "bolum_sarti": false,
     "bicim": null,
     "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
+      "İş deneyimi şartı olabilir",
+      "Yaş sınırı: 40 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -561,7 +568,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -599,7 +607,9 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ]
   },
   {
     "id": "kamuilan-b9a32ef7389c",
@@ -664,7 +674,9 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ]
   },
   {
     "id": "kamuilan-35acd34a6eee",
@@ -1349,7 +1361,8 @@
     "bolum_sarti": true,
     "bicim": "C",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -1523,7 +1536,9 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ]
   },
   {
     "id": "kamuilan-e09c769eaab4",
@@ -1654,7 +1669,8 @@
     "bolum_sarti": false,
     "bicim": null,
     "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
+      "İş deneyimi şartı olabilir",
+      "Yaş sınırı: 65 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -1777,7 +1793,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -1881,7 +1898,8 @@
     "bolum_sarti": false,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -1958,7 +1976,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -1994,7 +2013,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
@@ -2062,7 +2082,8 @@
     "bolum_sarti": true,
     "bicim": "A",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
     ]
   },
   {
