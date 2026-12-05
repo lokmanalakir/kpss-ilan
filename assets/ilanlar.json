@@ -29,7 +29,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-9cb46d0c87f1",
@@ -64,7 +67,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-c13b831a1253",
@@ -95,7 +101,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-e6b739f3b29e",
@@ -122,7 +129,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-48fa558d3a1f",
@@ -161,7 +169,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-cbfeaf777b81",
@@ -194,7 +205,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-05b5c254cff4",
@@ -263,7 +277,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": false,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-91989a9363e4",
@@ -328,7 +345,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-73d9363e541d",
@@ -361,7 +381,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-9b2ddd463840",
@@ -388,7 +409,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-9e228de5298c",
@@ -415,7 +437,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-700b65635c85",
@@ -442,7 +465,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-8c340ef9bcbc",
@@ -469,7 +493,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-08b161d2658e",
@@ -496,7 +523,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-f2e86f181839",
@@ -531,7 +559,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-ef75a785b2cf",
@@ -567,7 +598,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-b9a32ef7389c",
@@ -599,7 +631,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-969944b982f5",
@@ -630,7 +663,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-35acd34a6eee",
@@ -661,7 +695,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": false,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-7dee41f55501",
@@ -694,7 +731,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-9523a31b3e02",
@@ -729,7 +767,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-0fda90f4fc78",
@@ -764,7 +803,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": false,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "Belgeyi en az 3 yıldır taşımak"
+    ]
   },
   {
     "id": "kamuilan-6341421759b4",
@@ -807,7 +849,8 @@
     "en_erken_dogum_yili": 1991,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "B"
+    "bicim": "B",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-ffbfac715764",
@@ -866,7 +909,8 @@
     "en_erken_dogum_yili": 1991,
     "kpss_disi": false,
     "bolum_sarti": false,
-    "bicim": "B"
+    "bicim": "B",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-6713990a4f39",
@@ -917,7 +961,8 @@
     "en_erken_dogum_yili": 1991,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "B"
+    "bicim": "B",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-f1637dc725e4",
@@ -964,7 +1009,8 @@
     "en_erken_dogum_yili": 1991,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "B"
+    "bicim": "B",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-0986d24b61f0",
@@ -1007,7 +1053,8 @@
     "en_erken_dogum_yili": 1991,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "B"
+    "bicim": "B",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-37465ec9af71",
@@ -1038,7 +1085,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-741eaa88f20f",
@@ -1067,7 +1117,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-643c68aa4836",
@@ -1098,7 +1149,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-3687788c042f",
@@ -1130,7 +1184,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-8f3c1e11ff78",
@@ -1179,7 +1236,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-ada7a7e9a29d",
@@ -1213,7 +1271,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-e5adfcdd8b97",
@@ -1246,7 +1305,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-9ad2da98df60",
@@ -1285,7 +1347,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-00f07b7a3fa9",
@@ -1317,7 +1382,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-0303fd35de7d",
@@ -1354,7 +1422,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-4db577b77dce",
@@ -1385,7 +1456,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-5983a096aeeb",
@@ -1417,7 +1489,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-4a79b6dd0f51",
@@ -1449,7 +1522,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-e09c769eaab4",
@@ -1482,7 +1556,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-ccac3847fec4",
@@ -1512,7 +1587,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-e7c12859ee91",
@@ -1546,7 +1624,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-7244babb5afb",
@@ -1573,7 +1652,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": true,
     "bolum_sarti": false,
-    "bicim": null
+    "bicim": null,
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-64d8e91eb66c",
@@ -1625,7 +1707,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-c2d5d6e8dd9c",
@@ -1658,7 +1741,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-a757747ca596",
@@ -1691,7 +1775,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-de24d2e5c262",
@@ -1724,7 +1811,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-85a5e209676c",
@@ -1755,7 +1843,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-317d0d5350e1",
@@ -1788,7 +1879,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": false,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-008ff78ffa3b",
@@ -1824,7 +1918,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "C"
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-519e89173def",
@@ -1859,7 +1956,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-72e5e5630198",
@@ -1892,7 +1992,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-9d7fb831e639",
@@ -1923,7 +2026,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-da32b16db877",
@@ -1956,7 +2060,10 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ]
   },
   {
     "id": "kamuilan-5b137760bd44",
@@ -1987,7 +2094,8 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   },
   {
     "id": "kamuilan-be2ae9ae12d1",
@@ -2020,6 +2128,7 @@
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A"
+    "bicim": "A",
+    "ek_sartlar": []
   }
 ]
