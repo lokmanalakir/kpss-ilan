@@ -1,40 +1,5 @@
 [
   {
-    "id": "kamuilan-db9ff0e289f5",
-    "kurum": "ANKARA KALKINMA AJANSI",
-    "baslik": "2 SüREKLİ İŞÇİ ALACAK",
-    "kadro_sayisi": 2,
-    "ogrenimler": [
-      "yuksekLisans",
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-25",
-    "son_basvuru": "2027-01-11",
-    "yayin_tarihi": "2026-12-05",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
-    ]
-  },
-  {
     "id": "kamuilan-9cb46d0c87f1",
     "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
     "baslik": "59 ADET SÖZLEŞMELİ PERSONEL ALACAK",
@@ -71,7 +36,88 @@
     "ek_sartlar": [
       "İş deneyimi şartı olabilir",
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
+  },
+  {
+    "id": "kamuilan-db9ff0e289f5",
+    "kurum": "ANKARA KALKINMA AJANSI",
+    "baslik": "2 SüREKLİ İŞÇİ ALACAK",
+    "kadro_sayisi": 2,
+    "ogrenimler": [
+      "yuksekLisans",
+      "lisans"
+    ],
+    "kpss_turu": "P3",
+    "taban_puan": 70.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-25",
+    "son_basvuru": "2027-01-11",
+    "yayin_tarihi": "2026-12-05",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P3"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
+  },
+  {
+    "id": "kamuilan-cbfeaf777b81",
+    "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+    "baslik": "30 ZABITA MEMURU ALACAK",
+    "kadro_sayisi": 30,
+    "ogrenimler": [
+      "onlisans"
+    ],
+    "kpss_turu": "P93",
+    "taban_puan": 70.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [
+      "Sürücü belgesi (B)"
+    ],
+    "il": "İstanbul",
+    "nitelik_metni": "1 Zabıta Memuru GİH 8 27 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70 2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
+    "basvuru_baslangic": "2027-01-11",
+    "son_basvuru": "2027-01-13",
+    "yayin_tarihi": "2026-12-04",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P93"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "A",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir",
+      "Yaş sınırı: 30 yaşını doldurmamış olmak"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-c13b831a1253",
@@ -103,7 +149,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-e6b739f3b29e",
@@ -131,7 +180,10 @@
     "kpss_disi": true,
     "bolum_sarti": false,
     "bicim": null,
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-48fa558d3a1f",
@@ -173,44 +225,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
-  },
-  {
-    "id": "kamuilan-cbfeaf777b81",
-    "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
-    "baslik": "30 ZABITA MEMURU ALACAK",
-    "kadro_sayisi": 30,
-    "ogrenimler": [
-      "onlisans"
     ],
-    "kpss_turu": "P93",
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [
-      "Sürücü belgesi (B)"
-    ],
-    "il": "İstanbul",
-    "nitelik_metni": "1 Zabıta Memuru GİH 8 27 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70 2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
-    "basvuru_baslangic": "2027-01-11",
-    "son_basvuru": "2027-01-13",
-    "yayin_tarihi": "2026-12-04",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P93"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "A",
-    "ek_sartlar": [
-      "Boy/kilo şartı olabilir",
-      "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-05b5c254cff4",
@@ -251,6 +269,25 @@
     "durum": "duzeltme"
   },
   {
+    "id": "kamuilan-7247f53101b2",
+    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+    "baslik": "14 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kadro_sayisi": 14,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-03",
+    "son_basvuru": "2026-12-17",
+    "yayin_tarihi": "2026-12-03",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif"
+  },
+  {
     "id": "kamuilan-5e8350812b4f",
     "kurum": "GEREDE BELEDİYE BAŞKANLIĞI",
     "baslik": "1 MEMUR ALACAK",
@@ -286,7 +323,10 @@
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak",
       "PDF metni düzensiz okundu, şartları resmî ilandan oku"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-91989a9363e4",
@@ -306,55 +346,6 @@
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "duzeltme"
-  },
-  {
-    "id": "kamuilan-7247f53101b2",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-    "baslik": "14 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 14,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-03",
-    "son_basvuru": "2026-12-17",
-    "yayin_tarihi": "2026-12-03",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif"
-  },
-  {
-    "id": "kamuilan-f0dc4261064b",
-    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-    "baslik": "11 SÖZLEŞMELİ ALAN UZMANI ALACAK",
-    "kadro_sayisi": 11,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-02",
-    "son_basvuru": "2026-12-25",
-    "yayin_tarihi": "2026-12-02",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": true,
-    "bolum_sarti": false,
-    "bicim": null,
-    "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
-    ]
   },
   {
     "id": "kamuilan-73d9363e541d",
@@ -388,7 +379,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-9b2ddd463840",
@@ -416,7 +410,10 @@
     "kpss_disi": true,
     "bolum_sarti": false,
     "bicim": null,
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-9e228de5298c",
@@ -444,7 +441,10 @@
     "kpss_disi": true,
     "bolum_sarti": false,
     "bicim": null,
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-700b65635c85",
@@ -472,7 +472,43 @@
     "kpss_disi": true,
     "bolum_sarti": false,
     "bicim": null,
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
+  },
+  {
+    "id": "kamuilan-f0dc4261064b",
+    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+    "baslik": "11 SÖZLEŞMELİ ALAN UZMANI ALACAK",
+    "kadro_sayisi": 11,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-02",
+    "son_basvuru": "2026-12-25",
+    "yayin_tarihi": "2026-12-02",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": true,
+    "bolum_sarti": false,
+    "bicim": null,
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-8c340ef9bcbc",
@@ -503,7 +539,10 @@
     "ek_sartlar": [
       "İş deneyimi şartı olabilir",
       "Yaş sınırı: 40 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-08b161d2658e",
@@ -531,7 +570,10 @@
     "kpss_disi": true,
     "bolum_sarti": false,
     "bicim": null,
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-f2e86f181839",
@@ -570,7 +612,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-ef75a785b2cf",
@@ -609,7 +654,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-b9a32ef7389c",
@@ -642,7 +690,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-969944b982f5",
@@ -676,7 +727,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-35acd34a6eee",
@@ -710,7 +764,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-7dee41f55501",
@@ -744,7 +801,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-9523a31b3e02",
@@ -780,7 +840,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-0fda90f4fc78",
@@ -816,9 +879,10 @@
     "kpss_disi": false,
     "bolum_sarti": false,
     "bicim": "C",
-    "ek_sartlar": [
-      "Belgeyi en az 3 yıldır taşımak"
-    ]
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": 3,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-6341421759b4",
@@ -862,7 +926,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "B",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-ffbfac715764",
@@ -922,7 +989,10 @@
     "kpss_disi": false,
     "bolum_sarti": false,
     "bicim": "B",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-6713990a4f39",
@@ -974,7 +1044,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "B",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-f1637dc725e4",
@@ -1022,7 +1095,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "B",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-0986d24b61f0",
@@ -1066,7 +1142,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "B",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-37465ec9af71",
@@ -1100,37 +1179,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
-  },
-  {
-    "id": "kamuilan-741eaa88f20f",
-    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
-    "baslik": "1  ALACAK",
-    "kadro_sayisi": 1,
-    "ogrenimler": [
-      "lisans"
     ],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-11-26",
-    "son_basvuru": "2026-12-25",
-    "yayin_tarihi": "2026-11-26",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [],
-    "kadro_cesitli": true,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": []
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-643c68aa4836",
@@ -1164,7 +1216,43 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
+  },
+  {
+    "id": "kamuilan-741eaa88f20f",
+    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
+    "baslik": "1  ALACAK",
+    "kadro_sayisi": 1,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-11-26",
+    "son_basvuru": "2026-12-25",
+    "yayin_tarihi": "2026-11-26",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [],
+    "kadro_cesitli": true,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-3687788c042f",
@@ -1199,7 +1287,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-8f3c1e11ff78",
@@ -1249,7 +1340,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-ada7a7e9a29d",
@@ -1284,7 +1378,50 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
+  },
+  {
+    "id": "kamuilan-b86a42db583f",
+    "kurum": "JANDARMA GENEL KOMUTANLIĞI",
+    "baslik": "9000 UZMAN ERBAŞ TEMİN EDİLECEKTİR.",
+    "kadro_sayisi": 9000,
+    "ogrenimler": [
+      "yuksekLisans",
+      "onlisans",
+      "lisans",
+      "lise",
+      "ilkogretim"
+    ],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-11-23",
+    "son_basvuru": "2026-12-07",
+    "yayin_tarihi": "2026-11-23",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir",
+      "Boy/kilo şartı olabilir"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-e5adfcdd8b97",
@@ -1320,7 +1457,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "Boy/kilo şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 170,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-9ad2da98df60",
@@ -1363,7 +1503,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-00f07b7a3fa9",
@@ -1398,7 +1541,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-0303fd35de7d",
@@ -1438,39 +1584,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "Boy/kilo şartı olabilir"
-    ]
-  },
-  {
-    "id": "kamuilan-4db577b77dce",
-    "kurum": "BARTIN ÜNİVERSİTESİ",
-    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 1,
-    "ogrenimler": [
-      "onlisans"
     ],
-    "kpss_turu": "P93",
-    "taban_puan": 60.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-11-20",
-    "son_basvuru": "2026-12-05",
-    "yayin_tarihi": "2026-11-20",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P93"
-    ],
-    "kadro_cesitli": true,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": []
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-5983a096aeeb",
@@ -1503,7 +1620,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-4a79b6dd0f51",
@@ -1538,7 +1658,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-e09c769eaab4",
@@ -1572,7 +1695,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-ccac3847fec4",
@@ -1605,7 +1731,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-e7c12859ee91",
@@ -1640,7 +1769,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "C",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-7244babb5afb",
@@ -1671,7 +1803,10 @@
     "ek_sartlar": [
       "İş deneyimi şartı olabilir",
       "Yaş sınırı: 65 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-64d8e91eb66c",
@@ -1724,7 +1859,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-c2d5d6e8dd9c",
@@ -1758,7 +1896,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-a757747ca596",
@@ -1795,7 +1936,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-de24d2e5c262",
@@ -1829,7 +1973,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-85a5e209676c",
@@ -1863,7 +2010,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-317d0d5350e1",
@@ -1900,7 +2050,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-008ff78ffa3b",
@@ -1939,7 +2092,10 @@
     "bicim": "C",
     "ek_sartlar": [
       "İş deneyimi şartı olabilir"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-519e89173def",
@@ -1978,7 +2134,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-72e5e5630198",
@@ -2015,7 +2174,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-9d7fb831e639",
@@ -2047,7 +2209,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-da32b16db877",
@@ -2084,7 +2249,10 @@
     "ek_sartlar": [
       "Boy/kilo şartı olabilir",
       "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ]
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": 167,
+    "boy_min_kadin": 160
   },
   {
     "id": "kamuilan-5b137760bd44",
@@ -2116,7 +2284,10 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   },
   {
     "id": "kamuilan-be2ae9ae12d1",
@@ -2150,6 +2321,9 @@
     "kpss_disi": false,
     "bolum_sarti": true,
     "bicim": "A",
-    "ek_sartlar": []
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null
   }
 ]
