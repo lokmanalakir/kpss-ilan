@@ -3,6 +3,7 @@ import io
 import json
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -17,13 +18,16 @@ from detay import detay_ayristir  # noqa: E402
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130 Safari/537.36")
 BEKLEME = 1.5  # saniye, siteyi yormamak için
+METIN_ESIGI = 1500  # bundan kısa PDF metni eksik okunmuş sayılır
 KOK = Path(__file__).parent.parent / "assets"
 CIKTI = KOK / "ilanlar.json"
 DISARIDA = KOK / "disarida.json"
+META = KOK / "meta.json"
+TR_SAATI = timezone(timedelta(hours=3))
 
 AKADEMIK = ("ÖĞRETİM ÜYESİ", "ÖĞRETİM GÖREVLİSİ", "ÖĞRETİM ELEMANI",
             "ARAŞTIRMA GÖREVLİSİ", "OKUTMAN")
-ASKERI = ("UZMAN ERBAŞ",)
+ASKERI = ()  # Jandarma uzman erbaş gibi ilanlar da listelenir
 
 
 def tr_upper(s: str) -> str:
@@ -89,10 +93,10 @@ def main():
             d = s.get(url, headers={"Referer": BASE}, timeout=45)
             if d.content[:4] == b"%PDF":
                 metin = pdf_metni(d.content)
-                if len(metin.strip()) > 100:
-                    ilan.update(detay_ayristir(metin))
+                if len(metin.strip()) >= METIN_ESIGI:
+                    ilan.update(detay_ayristir(metin, ilan["baslik"]))
                 else:
-                    hatalar.append((ilan["kurum"], "PDF'ten metin çıkmadı (taranmış olabilir)"))
+                    hatalar.append((ilan["kurum"], "PDF metni eksik (taranmış ya da kısa)"))
             else:
                 hatalar.append((ilan["kurum"], f"PDF değil ({d.status_code})"))
         except Exception as e:  # sessiz geçme, kaydet
@@ -109,7 +113,13 @@ def main():
     KOK.mkdir(exist_ok=True)
     CIKTI.write_text(json.dumps(sonuc, ensure_ascii=False, indent=2), encoding="utf-8")
     DISARIDA.write_text(json.dumps(disarida, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Yazıldı:", CIKTI, "ve", DISARIDA)
+    meta = {
+        "guncelleme": datetime.now(TR_SAATI).isoformat(timespec="seconds"),
+        "ilan_sayisi": len(sonuc),
+        "toplam": beklenen,
+    }
+    META.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Yazıldı:", CIKTI, DISARIDA, "ve", META)
 
     if hatalar:
         print(f"\n{len(hatalar)} ilanda detay okunamadı (Kontrol et olarak kalır):")

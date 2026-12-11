@@ -27,8 +27,10 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
   late Ogrenim ogrenim;
   late Cinsiyet cinsiyet;
   late Set<String> sertifikalar;
+  DateTime? ehliyetTarihi;
   final Map<String, TextEditingController> puanKontrol = {};
   final TextEditingController dogumKontrol = TextEditingController();
+  final TextEditingController boyKontrol = TextEditingController();
 
   @override
   void initState() {
@@ -37,7 +39,9 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
     ogrenim = m?.ogrenim ?? Ogrenim.lise;
     cinsiyet = m?.cinsiyet ?? Cinsiyet.erkek;
     sertifikalar = {...?m?.sertifikalar};
+    ehliyetTarihi = m?.ehliyetTarihi;
     dogumKontrol.text = m?.dogumYili?.toString() ?? '';
+    boyKontrol.text = m?.boy?.toString() ?? '';
 
     final turler = <String>[...varsayilanTurler];
     for (final k in (m?.kpssPuanlari.keys ?? const <String>[])) {
@@ -56,6 +60,7 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
       c.dispose();
     }
     dogumKontrol.dispose();
+    boyKontrol.dispose();
     super.dispose();
   }
 
@@ -67,8 +72,22 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
         Ogrenim.yuksekLisans => 'Yüksek lisans',
       };
 
+  String _tarihMetni(DateTime d) => '${d.day}.${d.month}.${d.year}';
+
   void _hata(String mesaj) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(mesaj)));
+  }
+
+  Future<void> _ehliyetTarihiSec() async {
+    final simdi = DateTime.now();
+    final secilen = await showDatePicker(
+      context: context,
+      initialDate: ehliyetTarihi ?? DateTime(simdi.year - 3, simdi.month, 1),
+      firstDate: DateTime(1980),
+      lastDate: simdi,
+      helpText: 'Sürücü belgesi (B) alış tarihi',
+    );
+    if (secilen != null) setState(() => ehliyetTarihi = secilen);
   }
 
   Future<void> _turEkle() async {
@@ -129,12 +148,24 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
       }
     }
 
+    int? boy;
+    final bm = boyKontrol.text.trim();
+    if (bm.isNotEmpty) {
+      boy = int.tryParse(bm);
+      if (boy == null || boy < 120 || boy > 230) {
+        _hata('Boyunu santimetre olarak yaz (örn. 175)');
+        return;
+      }
+    }
+
     widget.onKaydet(Profil(
       ogrenim: ogrenim,
       cinsiyet: cinsiyet,
       kpssPuanlari: puanlar,
       sertifikalar: sertifikalar,
       dogumYili: dogum,
+      boy: boy,
+      ehliyetTarihi: ehliyetTarihi,
     ));
     _hata('Profil kaydedildi');
   }
@@ -178,18 +209,37 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
             ],
           ),
           const SizedBox(height: 20),
-          const Text('Doğum yılı (yaş şartı için)',
+          const Text('Doğum yılı ve boy (yaş ve boy şartları için)',
               style: TextStyle(fontWeight: FontWeight.bold)),
           const SizedBox(height: 8),
-          TextField(
-            controller: dogumKontrol,
-            keyboardType: TextInputType.number,
-            maxLength: 4,
-            decoration: const InputDecoration(
-              labelText: 'Doğum yılı',
-              border: OutlineInputBorder(),
-              counterText: '',
-            ),
+          Row(
+            children: [
+              Expanded(
+                child: TextField(
+                  controller: dogumKontrol,
+                  keyboardType: TextInputType.number,
+                  maxLength: 4,
+                  decoration: const InputDecoration(
+                    labelText: 'Doğum yılı',
+                    border: OutlineInputBorder(),
+                    counterText: '',
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: TextField(
+                  controller: boyKontrol,
+                  keyboardType: TextInputType.number,
+                  maxLength: 3,
+                  decoration: const InputDecoration(
+                    labelText: 'Boy (cm)',
+                    border: OutlineInputBorder(),
+                    counterText: '',
+                  ),
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 20),
           const Text('KPSS puanların (olmayanı boş bırak)',
@@ -231,6 +281,33 @@ class _ProfilEkraniState extends State<ProfilEkrani> {
                 }
               }),
             ),
+          const SizedBox(height: 8),
+          ListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Ehliyet (B) alış tarihi'),
+            subtitle: Text(
+              ehliyetTarihi == null
+                  ? 'Seçilmedi ("en az 3 yıldır" gibi şartlar için)'
+                  : _tarihMetni(ehliyetTarihi!),
+            ),
+            trailing: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                if (ehliyetTarihi != null)
+                  IconButton(
+                    tooltip: 'Temizle',
+                    icon: const Icon(Icons.close),
+                    onPressed: () => setState(() => ehliyetTarihi = null),
+                  ),
+                IconButton(
+                  tooltip: 'Tarih seç',
+                  icon: const Icon(Icons.calendar_month),
+                  onPressed: _ehliyetTarihiSec,
+                ),
+              ],
+            ),
+            onTap: _ehliyetTarihiSec,
+          ),
           const SizedBox(height: 16),
           FilledButton(onPressed: _kaydet, child: const Text('Kaydet')),
         ],

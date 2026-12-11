@@ -8,6 +8,8 @@ class Profil {
   final Map<String, double> kpssPuanlari; // {"P94": 72.5}
   final Set<String> sertifikalar;
   final int? dogumYili;
+  final int? boy; // cm
+  final DateTime? ehliyetTarihi; // sürücü belgesi (B) alış tarihi
 
   const Profil({
     required this.ogrenim,
@@ -15,5 +17,7 @@ class Profil {
     this.kpssPuanlari = const {},
     this.sertifikalar = const {},
     this.dogumYili,
+    this.boy,
+    this.ehliyetTarihi,
   });
 }

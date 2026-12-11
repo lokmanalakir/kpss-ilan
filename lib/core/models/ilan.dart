@@ -13,6 +13,13 @@ class Ilan {
   final double? tabanPuan;
   final bool kadroCesitli; // kadrolara göre şartlar değişiyor
   final bool kpssDisi; // KPSS ile alım yok
+  final int? ehliyetSuresiYil; // belgeyi en az kaç yıldır taşımak
+  final int? boyMinErkek; // cm
+  final int? boyMinKadin; // cm
+  final List<String> bolumAlternatifiBelge; // bölüm yerine geçebilen belge
+  final List<Kadro> kadrolar; // kadro bazlı şartlar (varsa)
+  final List<String> ekSartlar; // profilde karşılığı olmayan ek şartlar
+  final bool bolumSarti; // belirli bölüm/program/fakülte isteniyor olabilir
   final CinsiyetSarti? cinsiyetSarti; // null = bilinmiyor
   final List<String> sertifikaSartlari;
   final List<String> sertifikaIpucu; // metinde geçiyor ama zorunlu sayılmaz
@@ -38,6 +45,13 @@ class Ilan {
     this.tabanPuan,
     this.kadroCesitli = false,
     this.kpssDisi = false,
+    this.bolumSarti = false,
+    this.ekSartlar = const [],
+    this.ehliyetSuresiYil,
+    this.boyMinErkek,
+    this.boyMinKadin,
+    this.bolumAlternatifiBelge = const [],
+    this.kadrolar = const [],
     this.cinsiyetSarti,
     this.sertifikaSartlari = const [],
     this.sertifikaIpucu = const [],
@@ -57,11 +71,66 @@ class Ilan {
   List<String> get aranan =>
       kpssTurleri.isNotEmpty ? kpssTurleri : (kpssTuru != null ? [kpssTuru!] : const []);
 
+  /// İlanın hitap ettiği öğrenim düzeyleri: öğrenim şartı, kadrolar ve KPSS türü
+  /// (P94 ortaöğretim, P93 önlisans, P3 lisans).
+  Set<Ogrenim> get seviyeler {
+    final s = <Ogrenim>{...ogrenimler};
+    for (final k in kadrolar) {
+      s.addAll(k.ogrenimler);
+    }
+    for (final t in aranan) {
+      switch (t) {
+        case 'P94':
+          s.add(Ogrenim.lise);
+        case 'P93':
+          s.add(Ogrenim.onlisans);
+        case 'P3':
+          s.add(Ogrenim.lisans);
+      }
+    }
+    return s;
+  }
+
   static DateTime? _tarih(dynamic v) =>
       v is String ? DateTime.tryParse(v) : null;
 
   static List<String> _liste(dynamic v) =>
       v is List ? v.map((e) => e.toString()).toList() : <String>[];
+
+  /// Bu ilanın tek bir kadrosunu, kendi başına bir ilanmış gibi döndürür.
+  /// Kadroda yazmayan bilgiler (KPSS türü, taban puan, ortak yaş sınırı)
+  /// ilandan alınır.
+  Ilan kadroIlani(Kadro k) => Ilan(
+        id: id,
+        kurum: kurum,
+        baslik: baslik,
+        kadroSayisi: kadroSayisi,
+        ogrenimler: k.ogrenimler.isNotEmpty ? k.ogrenimler : ogrenimler,
+        kpssTuru: k.kpssTurleri.isNotEmpty ? null : kpssTuru,
+        kpssTurleri: k.kpssTurleri.isNotEmpty ? k.kpssTurleri : kpssTurleri,
+        tabanPuan: k.tabanPuan ?? tabanPuan,
+        kadroCesitli: false,
+        kpssDisi: kpssDisi,
+        bolumSarti: k.bolumSarti,
+        bolumAlternatifiBelge: k.bolumAlternatifiBelge,
+        ekSartlar: k.ekSartlar,
+        ehliyetSuresiYil: k.ehliyetSuresiYil,
+        boyMinErkek: k.boyMinErkek,
+        boyMinKadin: k.boyMinKadin,
+        cinsiyetSarti: k.cinsiyetSarti,
+        sertifikaSartlari: k.sertifikaSartlari,
+        sertifikaIpucu: const [],
+        enErkenDogumYili: k.enErkenDogumYili ?? enErkenDogumYili,
+        il: il,
+        iller: iller,
+        nitelikMetni: nitelikMetni,
+        durum: durum,
+        basvuruBaslangic: basvuruBaslangic,
+        sonBasvuru: sonBasvuru,
+        yayinTarihi: yayinTarihi,
+        kaynak: kaynak,
+        kaynakUrl: kaynakUrl,
+      );
 
   factory Ilan.fromJson(Map<String, dynamic> j) {
     final ogrenimAdlari = Ogrenim.values.asNameMap();
@@ -82,6 +151,15 @@ class Ilan {
       tabanPuan: (j['taban_puan'] as num?)?.toDouble(),
       kadroCesitli: j['kadro_cesitli'] == true,
       kpssDisi: j['kpss_disi'] == true,
+      bolumSarti: j['bolum_sarti'] == true,
+      ekSartlar: _liste(j['ek_sartlar']),
+      ehliyetSuresiYil: (j['ehliyet_suresi_yil'] as num?)?.toInt(),
+      boyMinErkek: (j['boy_min_erkek'] as num?)?.toInt(),
+      boyMinKadin: (j['boy_min_kadin'] as num?)?.toInt(),
+      bolumAlternatifiBelge: _liste(j['bolum_alternatifi_belge']),
+      kadrolar: (j['kadrolar'] as List? ?? const [])
+          .map((e) => Kadro.fromJson(e as Map<String, dynamic>))
+          .toList(),
       cinsiyetSarti:
           cs is String ? CinsiyetSarti.values.asNameMap()[cs] : null,
       sertifikaSartlari: _liste(j['sertifika_sartlari']),
@@ -96,6 +174,67 @@ class Ilan {
       yayinTarihi: _tarih(j['yayin_tarihi']) ?? DateTime.now(),
       kaynak: (j['kaynak'] as String?) ?? '',
       kaynakUrl: (j['kaynak_url'] as String?) ?? '',
+    );
+  }
+}
+
+/// Birden fazla kadrosu olan ilanlarda her kadronun kendi şartları.
+class Kadro {
+  final String unvan;
+  final Set<Ogrenim> ogrenimler;
+  final List<String> kpssTurleri;
+  final double? tabanPuan;
+  final CinsiyetSarti? cinsiyetSarti;
+  final List<String> sertifikaSartlari;
+  final List<String> bolumAlternatifiBelge;
+  final bool bolumSarti;
+  final List<String> ekSartlar;
+  final int? enErkenDogumYili;
+  final int? boyMinErkek;
+  final int? boyMinKadin;
+  final int? ehliyetSuresiYil;
+
+  const Kadro({
+    required this.unvan,
+    this.ogrenimler = const {},
+    this.kpssTurleri = const [],
+    this.tabanPuan,
+    this.cinsiyetSarti,
+    this.sertifikaSartlari = const [],
+    this.bolumAlternatifiBelge = const [],
+    this.bolumSarti = false,
+    this.ekSartlar = const [],
+    this.enErkenDogumYili,
+    this.boyMinErkek,
+    this.boyMinKadin,
+    this.ehliyetSuresiYil,
+  });
+
+  static List<String> _liste(dynamic v) =>
+      v is List ? v.map((e) => e.toString()).toList() : <String>[];
+
+  factory Kadro.fromJson(Map<String, dynamic> j) {
+    final adlar = Ogrenim.values.asNameMap();
+    final ogr = <Ogrenim>{};
+    for (final e in (j['ogrenimler'] as List? ?? const [])) {
+      final o = adlar[e.toString()];
+      if (o != null) ogr.add(o);
+    }
+    final cs = j['cinsiyet_sarti'];
+    return Kadro(
+      unvan: (j['unvan'] as String?) ?? '',
+      ogrenimler: ogr,
+      kpssTurleri: _liste(j['kpss_turleri']),
+      tabanPuan: (j['taban_puan'] as num?)?.toDouble(),
+      cinsiyetSarti: cs is String ? CinsiyetSarti.values.asNameMap()[cs] : null,
+      sertifikaSartlari: _liste(j['sertifika_sartlari']),
+      bolumAlternatifiBelge: _liste(j['bolum_alternatifi_belge']),
+      bolumSarti: j['bolum_sarti'] == true,
+      ekSartlar: _liste(j['ek_sartlar']),
+      enErkenDogumYili: (j['en_erken_dogum_yili'] as num?)?.toInt(),
+      boyMinErkek: (j['boy_min_erkek'] as num?)?.toInt(),
+      boyMinKadin: (j['boy_min_kadin'] as num?)?.toInt(),
+      ehliyetSuresiYil: (j['ehliyet_suresi_yil'] as num?)?.toInt(),
     );
   }
 }

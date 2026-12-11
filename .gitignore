@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+scraper/guncelle.log
+
+scraper/ornekler/
+scraper/guncelle.log

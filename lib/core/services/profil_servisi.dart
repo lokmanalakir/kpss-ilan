@@ -19,6 +19,8 @@ class ProfilServisi {
             .map((k, v) => MapEntry(k, (v as num).toDouble())),
         sertifikalar: Set<String>.from(j['sertifikalar'] ?? const []),
         dogumYili: (j['dogum_yili'] as num?)?.toInt(),
+        boy: (j['boy'] as num?)?.toInt(),
+        ehliyetTarihi: DateTime.tryParse((j['ehliyet_tarihi'] as String?) ?? ''),
       );
     } catch (_) {
       return null;
@@ -35,6 +37,8 @@ class ProfilServisi {
         'kpss': p.kpssPuanlari,
         'sertifikalar': p.sertifikalar.toList(),
         'dogum_yili': p.dogumYili,
+        'boy': p.boy,
+        'ehliyet_tarihi': p.ehliyetTarihi?.toIso8601String(),
       }),
     );
   }
