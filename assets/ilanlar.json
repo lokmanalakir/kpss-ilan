@@ -1,5 +1,24 @@
 [
   {
+    "id": "kamuilan-95c6a0c412fd",
+    "kurum": "MARMARA ÜNİVERSİTESİ",
+    "baslik": "3 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kadro_sayisi": 3,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-11",
+    "son_basvuru": "2026-12-25",
+    "yayin_tarihi": "2026-12-11",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif"
+  },
+  {
     "id": "kamuilan-382982d07c0c",
     "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
     "baslik": "2 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -34,25 +53,6 @@
     "boy_min_erkek": null,
     "boy_min_kadin": null,
     "kadrolar": []
-  },
-  {
-    "id": "kamuilan-95c6a0c412fd",
-    "kurum": "MARMARA ÜNİVERSİTESİ",
-    "baslik": "3 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 3,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-11",
-    "son_basvuru": "2026-12-25",
-    "yayin_tarihi": "2026-12-11",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif"
   },
   {
     "id": "kamuilan-ac5025de297d",
@@ -129,6 +129,46 @@
     "kadrolar": []
   },
   {
+    "id": "kamuilan-81f3be9079ae",
+    "kurum": "TARIM VE ORMAN BAKANLIĞI",
+    "baslik": "128 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kadro_sayisi": 128,
+    "ogrenimler": [
+      "onlisans",
+      "lisans",
+      "lise"
+    ],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": "farketmez",
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-14",
+    "son_basvuru": "2026-12-20",
+    "yayin_tarihi": "2026-12-11",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P3",
+      "P93",
+      "P94"
+    ],
+    "kadro_cesitli": true,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
     "id": "kamuilan-e240de5801d7",
     "kurum": "NÜKLEER DÜZENLEME KURUMU",
     "baslik": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
@@ -170,25 +210,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-05b5c254cff4",
-    "kurum": "MERSİN ÜNİVERSİTESİ",
-    "baslik": "DÜZELTME İLANI",
-    "kadro_sayisi": 0,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-10",
-    "son_basvuru": "2026-12-17",
-    "yayin_tarihi": "2026-12-10",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "duzeltme"
-  },
-  {
     "id": "kamuilan-4b475d0713fb",
     "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
     "baslik": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK",
@@ -221,6 +242,25 @@
     "boy_min_erkek": null,
     "boy_min_kadin": null,
     "kadrolar": []
+  },
+  {
+    "id": "kamuilan-05b5c254cff4",
+    "kurum": "MERSİN ÜNİVERSİTESİ",
+    "baslik": "DÜZELTME İLANI",
+    "kadro_sayisi": 0,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-10",
+    "son_basvuru": "2026-12-17",
+    "yayin_tarihi": "2026-12-10",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "duzeltme"
   },
   {
     "id": "kamuilan-b5a869c63096",
@@ -391,6 +431,42 @@
     "kadrolar": []
   },
   {
+    "id": "kamuilan-9870ee3965fd",
+    "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+    "baslik": "3 MÜFETTİŞ YARDIMCISI ALACAK",
+    "kadro_sayisi": 3,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": "P48",
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-08",
+    "son_basvuru": "2027-01-08",
+    "yayin_tarihi": "2026-12-08",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P48"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
     "id": "kamuilan-1033792523f7",
     "kurum": "BOZKÖY BELEDİYE BAŞKANLIĞI",
     "baslik": "1 ZABITA MEMURU ALACAK",
@@ -408,6 +484,38 @@
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "aktif"
+  },
+  {
+    "id": "kamuilan-cf85dd3191be",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
+    "baslik": "3  ALACAK",
+    "kadro_sayisi": 3,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-08",
+    "son_basvuru": "2026-12-22",
+    "yayin_tarihi": "2026-12-08",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": true,
+    "bolum_sarti": false,
+    "bicim": null,
+    "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
   },
   {
     "id": "kamuilan-c98c6e49c2f6",
@@ -461,74 +569,6 @@
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "duzeltme"
-  },
-  {
-    "id": "kamuilan-9870ee3965fd",
-    "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-    "baslik": "3 MÜFETTİŞ YARDIMCISI ALACAK",
-    "kadro_sayisi": 3,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P48",
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-08",
-    "son_basvuru": "2027-01-08",
-    "yayin_tarihi": "2026-12-08",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P48"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-cf85dd3191be",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
-    "baslik": "3  ALACAK",
-    "kadro_sayisi": 3,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-08",
-    "son_basvuru": "2026-12-22",
-    "yayin_tarihi": "2026-12-08",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": true,
-    "bolum_sarti": false,
-    "bicim": null,
-    "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
   },
   {
     "id": "kamuilan-b29bca460473",
@@ -613,45 +653,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-db9ff0e289f5",
-    "kurum": "ANKARA KALKINMA AJANSI",
-    "baslik": "2 SüREKLİ İŞÇİ ALACAK",
-    "kadro_sayisi": 2,
-    "ogrenimler": [
-      "yuksekLisans",
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-25",
-    "son_basvuru": "2027-01-11",
-    "yayin_tarihi": "2026-12-05",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
     "id": "kamuilan-9cb46d0c87f1",
     "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
     "baslik": "59 ADET SÖZLEŞMELİ PERSONEL ALACAK",
@@ -688,6 +689,45 @@
     "ek_sartlar": [
       "İş deneyimi şartı olabilir",
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
+    "id": "kamuilan-db9ff0e289f5",
+    "kurum": "ANKARA KALKINMA AJANSI",
+    "baslik": "2 SüREKLİ İŞÇİ ALACAK",
+    "kadro_sayisi": 2,
+    "ogrenimler": [
+      "yuksekLisans",
+      "lisans"
+    ],
+    "kpss_turu": "P3",
+    "taban_puan": 70.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-25",
+    "son_basvuru": "2027-01-11",
+    "yayin_tarihi": "2026-12-05",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P3"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "İş deneyimi şartı olabilir"
     ],
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": null,
@@ -961,25 +1001,6 @@
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "aktif"
-  },
-  {
-    "id": "kamuilan-91989a9363e4",
-    "kurum": "BERGAMA BELEDİYE BAŞKANLIĞI",
-    "baslik": "DÜZELTME İLANI",
-    "kadro_sayisi": 0,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-09",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-12-03",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "duzeltme"
   },
   {
     "id": "kamuilan-5e8350812b4f",
@@ -1306,44 +1327,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-7dee41f55501",
-    "kurum": "BAŞYAYLA BELEDİYE BAŞKANLIĞI",
-    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 1,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 75.0,
-    "cinsiyet_sarti": "farketmez",
-    "sertifika_sartlari": [
-      "Sürücü belgesi (B)"
-    ],
-    "il": "Karaman",
-    "nitelik_metni": "1 Mühendis TH 8 1 - Lisans düzeyinde eğitim veren inşaat mühendisliği bölümünden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/ Erkek P3 75",
-    "basvuru_baslangic": "2027-01-06",
-    "son_basvuru": "2027-01-08",
-    "yayin_tarihi": "2026-11-30",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "A",
-    "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
     "id": "kamuilan-f2e86f181839",
     "kurum": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
     "baslik": "90 MEMUR ALACAK",
@@ -1387,31 +1370,37 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-08b161d2658e",
-    "kurum": "ETİ MADEN İŞLETMELERİ  GENEL MÜDÜRLÜĞÜ",
-    "baslik": "7 ENGELLİ VE 6 ESKİ HÜKÜMLÜ İŞÇİ ALACAK",
-    "kadro_sayisi": 7,
-    "ogrenimler": [],
-    "kpss_turu": null,
-    "taban_puan": null,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-07",
-    "son_basvuru": "2026-12-11",
+    "id": "kamuilan-7dee41f55501",
+    "kurum": "BAŞYAYLA BELEDİYE BAŞKANLIĞI",
+    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kadro_sayisi": 1,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": "P3",
+    "taban_puan": 75.0,
+    "cinsiyet_sarti": "farketmez",
+    "sertifika_sartlari": [
+      "Sürücü belgesi (B)"
+    ],
+    "il": "Karaman",
+    "nitelik_metni": "1 Mühendis TH 8 1 - Lisans düzeyinde eğitim veren inşaat mühendisliği bölümünden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/ Erkek P3 75",
+    "basvuru_baslangic": "2027-01-06",
+    "son_basvuru": "2027-01-08",
     "yayin_tarihi": "2026-11-30",
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "aktif",
-    "kpss_turleri": [],
+    "kpss_turleri": [
+      "P3"
+    ],
     "kadro_cesitli": false,
     "sertifika_ipucu": [],
     "iller": [],
     "en_erken_dogum_yili": null,
-    "kpss_disi": true,
-    "bolum_sarti": false,
-    "bicim": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "A",
     "ek_sartlar": [],
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": null,
@@ -1750,725 +1739,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-9ad2da98df60",
-    "kurum": "İÇİŞLERİ BAKANLIĞI",
-    "baslik": "1170 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 1170,
-    "ogrenimler": [
-      "onlisans",
-      "lisans",
-      "lise"
-    ],
-    "kpss_turu": null,
-    "taban_puan": 60.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-07",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-11-23",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3",
-      "P93",
-      "P94"
-    ],
-    "kadro_cesitli": true,
-    "sertifika_ipucu": [
-      "Sürücü belgesi (B)",
-      "Avukatlık ruhsatnamesi",
-      "Güvenlik görevlisi sertifikası"
-    ],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "Mesleki çalışma deneyimi şartı olabilir",
-      "Boy/kilo şartı olabilir",
-      "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": [
-      {
-        "unvan": "ARŞİV UZMANI",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "AVUKAT",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [
-          "Avukatlık ruhsatnamesi"
-        ],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "PROGRAMCI",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "MİMAR",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (Elektrik- Elektronik)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (Makine)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (Bilgisayar)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (İnşaat)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (Maden)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Mühendis (Çevre)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "PSİKOLOG",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Tekniker (Elektrik-Elektronik)",
-        "ogrenimler": [
-          "onlisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Tekniker (Elektronik Haberleşme Teknolojisi)",
-        "ogrenimler": [
-          "onlisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Teknisyen (Elektrik-Elektronik)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Teknisyen (Sıhhi Tesisat)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Teknisyen (Klima)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Teknisyen (Motor)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Teknisyen (Marangoz)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Diğer Teknik Hizmet Personeli (Grafiker)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Diğer Teknik Hizmet Personeli (İstatistikçi)",
-        "ogrenimler": [
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "BÜRO PERSONELİ",
-        "ogrenimler": [
-          "onlisans",
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "ÇAĞRI KARŞILAMA PERSONELİ",
-        "ogrenimler": [
-          "onlisans",
-          "lisans"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Şoför)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [
-          "Sürücü belgesi (B)"
-        ],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": false,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Temizlik Görevlisi)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": false,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı-Aşçı Yardımcısı)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı-Tatlı Ustası)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı-Pide Ustası)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı-Kebap Ustası)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Aşçı-Kasap)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Garson)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Boyacı-Badanacı)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Bulaşıkçı)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": false,
-        "ek_sartlar": [],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Bahçıvan)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir",
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Taş Ustası)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Mesleki çalışma deneyimi şartı olabilir"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "Destek Personeli (Kaloriferci)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": true,
-        "ek_sartlar": [
-          "Alan mezunu olmalısın ya da mesleki deneyim belgen olmalı"
-        ],
-        "en_erken_dogum_yili": null,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      },
-      {
-        "unvan": "KORUMA VE GÜVENLİK GÖREVLİSİ (Silahlı)",
-        "ogrenimler": [
-          "lise"
-        ],
-        "kpss_turleri": [],
-        "taban_puan": null,
-        "cinsiyet_sarti": "farketmez",
-        "sertifika_sartlari": [
-          "Güvenlik görevlisi sertifikası"
-        ],
-        "bolum_alternatifi_belge": [],
-        "bolum_sarti": false,
-        "ek_sartlar": [
-          "Yaş sınırı: 35 yaşını doldurmamış olmak"
-        ],
-        "en_erken_dogum_yili": 1992,
-        "boy_min_erkek": null,
-        "boy_min_kadin": null,
-        "ehliyet_suresi_yil": null
-      }
-    ]
-  },
-  {
     "id": "kamuilan-5983a096aeeb",
     "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
     "baslik": "50 MÜFETTİŞ YARDIMCISI ALACAK",
@@ -2791,44 +2061,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-85a5e209676c",
-    "kurum": "ZAFER KALKINMA AJANSI",
-    "baslik": "2 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 2,
-    "ogrenimler": [
-      "yuksekLisans",
-      "onlisans",
-      "lisans"
-    ],
-    "kpss_turu": null,
-    "taban_puan": 80.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-11-25",
-    "son_basvuru": "2026-12-14",
-    "yayin_tarihi": "2026-11-04",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [],
-    "kadro_cesitli": true,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
     "id": "kamuilan-de24d2e5c262",
     "kurum": "TANOBA BELEDİYE BAŞKANLIĞI",
     "baslik": "1 MEMUR ALACAK",
@@ -2867,87 +2099,41 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-317d0d5350e1",
-    "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
-    "baslik": "1 MEMUR ALACAK",
-    "kadro_sayisi": 1,
+    "id": "kamuilan-85a5e209676c",
+    "kurum": "ZAFER KALKINMA AJANSI",
+    "baslik": "2 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kadro_sayisi": 2,
     "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": "erkek",
-    "sertifika_sartlari": [
-      "Sürücü belgesi (B)"
-    ],
-    "il": "Ağrı",
-    "nitelik_metni": "1 İtfaiye Eri GİH 11 1 Lisans düzeyinde eğitim veren kurumların herhangi birinden mezun olmak. En az (B) sınıfı Sürücü belgesine sahip olmak. Erkek P3 En az 70 Puan",
-    "basvuru_baslangic": "2026-12-09",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-11-03",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": false,
-    "bicim": "A",
-    "ek_sartlar": [
-      "Boy/kilo şartı olabilir",
-      "Yaş sınırı: 30 yaşını doldurmamış olmak"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": 167,
-    "boy_min_kadin": 160,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-519e89173def",
-    "kurum": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI",
-    "baslik": "36 ZABITA MEMURU ALACAK",
-    "kadro_sayisi": 36,
-    "ogrenimler": [
+      "yuksekLisans",
       "onlisans",
       "lisans"
     ],
     "kpss_turu": null,
-    "taban_puan": 65.0,
-    "cinsiyet_sarti": "farketmez",
-    "sertifika_sartlari": [
-      "Sürücü belgesi (B)"
-    ],
-    "il": "İstanbul",
-    "nitelik_metni": "1 Zabıta Memuru GİH 9 18 - Lisans düzeyinde eğitim veren kurumların kamu yönetimi, yerel yönetimler, işletme, siyaset bilimi ve kamu yönetimi, siyaset bilimi, çalışma ekonomisi ve endüstri ilişkileri programlarının birinden mezun olmak. - En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P3 En az 65 puan 2 Zabıta Memuru GİH 9 5 - Lisans düzeyinde eğitim veren kurumların inşaat mühendisliği, çevre mühendisliği, veteriner, gıda mühendisliği programlarının birinden mezun olmak. - En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P3 En az 65 puan 3 Zabıta Memuru GİH 10 13 - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım önlisans programlarının birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P93 En az 65 puan",
-    "basvuru_baslangic": "2026-12-07",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-10-28",
+    "taban_puan": 80.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-11-25",
+    "son_basvuru": "2026-12-14",
+    "yayin_tarihi": "2026-11-04",
     "kaynak": "kamuilan",
     "kaynak_url": "https://kamuilan.sbb.gov.tr/",
     "durum": "aktif",
-    "kpss_turleri": [
-      "P3",
-      "P93"
-    ],
+    "kpss_turleri": [],
     "kadro_cesitli": true,
     "sertifika_ipucu": [],
     "iller": [],
     "en_erken_dogum_yili": null,
     "kpss_disi": false,
     "bolum_sarti": true,
-    "bicim": "A",
+    "bicim": "C",
     "ek_sartlar": [
-      "Boy/kilo şartı olabilir",
-      "Yaş sınırı: 30 yaşını doldurmamış olmak"
+      "İş deneyimi şartı olabilir"
     ],
     "ehliyet_suresi_yil": null,
-    "boy_min_erkek": 167,
-    "boy_min_kadin": 160,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
     "kadrolar": []
   },
   {
@@ -2989,80 +2175,6 @@
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": 167,
     "boy_min_kadin": 160,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-5b137760bd44",
-    "kurum": "BERGAMA BELEDİYE BAŞKANLIĞI",
-    "baslik": "4 MEMUR ALACAK",
-    "kadro_sayisi": 4,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 80.0,
-    "cinsiyet_sarti": "farketmez",
-    "sertifika_sartlari": [],
-    "il": "İzmir",
-    "nitelik_metni": "1 Memur G.İ.H 7 2 Lisans düzeyinde eğitim veren kurumların ekonomi, iktisat, maliye bölümlerinin birinden mezun olmak Kadın/ Erkek P3 En az 80 Puan 2 Evlendirme Memuru G.İ.H 8 2 Lisans düzeyinde eğitim veren kurumların uluslararası ilişkiler, maliye, halkla ilişkiler ve tanıtım bölümlerinin birinden mezun olmak Kadın/ Erkek P3 En az 80 Puan",
-    "basvuru_baslangic": "2026-12-09",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-10-26",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "A",
-    "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-be2ae9ae12d1",
-    "kurum": "AKHİSAR BELEDİYE BAŞKANLIĞI",
-    "baslik": "1 MEMUR ALACAK",
-    "kadro_sayisi": 1,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P3",
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": "farketmez",
-    "sertifika_sartlari": [
-      "Sürücü belgesi (B)"
-    ],
-    "il": "Manisa",
-    "nitelik_metni": "1 Mühendis TH 5 1 Lisans düzeyinde eğitim veren kurumların makine mühendisliği programından mezun olmak. En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P3 En az 70 Puan",
-    "basvuru_baslangic": "2026-11-30",
-    "son_basvuru": "2026-12-11",
-    "yayin_tarihi": "2026-10-21",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P3"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "A",
-    "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
     "kadrolar": []
   }
 ]
