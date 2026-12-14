@@ -190,6 +190,40 @@
     "kadrolar": []
   },
   {
+    "id": "kamuilan-1996ef523adc",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+    "baslik": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
+    "kadro_sayisi": 0,
+    "ogrenimler": [],
+    "kpss_turu": null,
+    "taban_puan": null,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-14",
+    "son_basvuru": "2026-12-28",
+    "yayin_tarihi": "2026-12-14",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": true,
+    "bolum_sarti": false,
+    "bicim": null,
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
     "id": "kamuilan-11979f44156d",
     "kurum": "SİBER GÜVENLİK BAŞKANLIĞI",
     "baslik": "SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI",
@@ -311,6 +345,44 @@
     "durum": "aktif"
   },
   {
+    "id": "kamuilan-90af6537be90",
+    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+    "baslik": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
+    "kadro_sayisi": 10,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": "P48",
+    "taban_puan": 80.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-28",
+    "son_basvuru": "2027-01-08",
+    "yayin_tarihi": "2026-12-11",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P48"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
     "id": "kamuilan-81f3be9079ae",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "baslik": "128 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -345,44 +417,6 @@
     "bolum_sarti": true,
     "bicim": "C",
     "ek_sartlar": [],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-90af6537be90",
-    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
-    "baslik": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
-    "kadro_sayisi": 10,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P48",
-    "taban_puan": 80.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-28",
-    "son_basvuru": "2027-01-08",
-    "yayin_tarihi": "2026-12-11",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P48"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ],
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": null,
     "boy_min_kadin": null,
