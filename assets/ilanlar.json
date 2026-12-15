@@ -743,44 +743,6 @@
     "kadrolar": []
   },
   {
-    "id": "kamuilan-90af6537be90",
-    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
-    "baslik": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
-    "kadro_sayisi": 10,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": "P48",
-    "taban_puan": 80.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-12-28",
-    "son_basvuru": "2027-01-08",
-    "yayin_tarihi": "2026-12-11",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P48"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
     "id": "kamuilan-81f3be9079ae",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "baslik": "128 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -815,6 +777,44 @@
     "bolum_sarti": true,
     "bicim": "C",
     "ek_sartlar": [],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
+    "id": "kamuilan-90af6537be90",
+    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+    "baslik": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
+    "kadro_sayisi": 10,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": "P48",
+    "taban_puan": 80.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2026-12-28",
+    "son_basvuru": "2027-01-08",
+    "yayin_tarihi": "2026-12-11",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P48"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "Yaş sınırı: 35 yaşını doldurmamış olmak"
+    ],
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": null,
     "boy_min_kadin": null,
@@ -1970,44 +1970,6 @@
     "bicim": "C",
     "ek_sartlar": [
       "Yaş sınırı: 35 yaşını doldurmamış olmak"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
-    "id": "kamuilan-35acd34a6eee",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "7 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kadro_sayisi": 7,
-    "ogrenimler": [
-      "lise"
-    ],
-    "kpss_turu": "P94",
-    "taban_puan": 60.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2026-11-30",
-    "son_basvuru": "2026-12-15",
-    "yayin_tarihi": "2026-11-30",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P94"
-    ],
-    "kadro_cesitli": true,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": false,
-    "bicim": "C",
-    "ek_sartlar": [
-      "İş deneyimi şartı olabilir"
     ],
     "ehliyet_suresi_yil": null,
     "boy_min_erkek": null,
