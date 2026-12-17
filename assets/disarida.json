@@ -12,21 +12,27 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-ad0036ae6070",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
     "id": "kamuilan-ff9b66e5c106",
     "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ad0036ae6070",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
+    "kategori": "iptal"
+  },
+  {
     "id": "kamuilan-149891941beb",
     "kurum": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ",
     "baslik": "İPTAL İLANI",
+    "kategori": "iptal"
+  },
+  {
+    "id": "kamuilan-b611ecf922df",
+    "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+    "baslik": "1 ADET ÖĞRETİM GÖREVLİSİ İLANI MAHKEME KARARINA İSTİNADEN İPTAL EDİLMİŞTİR.",
     "kategori": "iptal"
   },
   {
@@ -84,21 +90,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-da623ee91a68",
-    "kurum": "BALIKESİR ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-63bf02c79ed4",
     "kurum": "KAFKAS ÜNİVERSİTESİ",
     "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-227b9c46aef1",
-    "kurum": "KIRKLARELİ ÜNİVERSİTESİ",
-    "baslik": "25 ÖĞRETİM ELEMANI ALACAK",
+    "id": "kamuilan-da623ee91a68",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -106,6 +106,12 @@
     "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
     "baslik": "1  ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
     "kategori": "iptal"
+  },
+  {
+    "id": "kamuilan-227b9c46aef1",
+    "kurum": "KIRKLARELİ ÜNİVERSİTESİ",
+    "baslik": "25 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
   },
   {
     "id": "kamuilan-999232ba37c3",
@@ -180,12 +186,6 @@
     "kategori": "iptal"
   },
   {
-    "id": "kamuilan-54e4a1e19302",
-    "kurum": "AKDENİZ ÜNİVERSİTESİ",
-    "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-88d74a5b2773",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
@@ -195,6 +195,12 @@
     "id": "kamuilan-babebded52b6",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "4  ADET ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-54e4a1e19302",
+    "kurum": "AKDENİZ ÜNİVERSİTESİ",
+    "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
