@@ -1,5 +1,29 @@
 [
   {
+    "id": "kamuilan-a38e5f3c53cf",
+    "kurum": "GAZİANTEP ÜNİVERSİTESİ",
+    "baslik": "40 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-17aa616880a9",
+    "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
+    "baslik": "18 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-6a487bacd5e8",
+    "kurum": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
+    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-8dbc08e22d5a",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-feb956d515b3",
     "kurum": "SAMSUN ÜNİVERSİTESİ",
     "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
@@ -10,30 +34,6 @@
     "kurum": "SAMSUN ÜNİVERSİTESİ",
     "baslik": "2 ARAŞTIRMA GÖREVLİSİ ALACAK",
     "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-ff9b66e5c106",
-    "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-ad0036ae6070",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
-    "id": "kamuilan-149891941beb",
-    "kurum": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
-    "id": "kamuilan-b611ecf922df",
-    "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
-    "baslik": "1 ADET ÖĞRETİM GÖREVLİSİ İLANI MAHKEME KARARINA İSTİNADEN İPTAL EDİLMİŞTİR.",
-    "kategori": "iptal"
   },
   {
     "id": "kamuilan-8a0114f5a921",
@@ -48,10 +48,22 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-ebaf9ff29ba7",
-    "kurum": "GİRESUN ÜNİVERSİTESİ",
-    "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-b611ecf922df",
+    "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+    "baslik": "1 ADET ÖĞRETİM GÖREVLİSİ İLANI MAHKEME KARARINA İSTİNADEN İPTAL EDİLMİŞTİR.",
+    "kategori": "iptal"
+  },
+  {
+    "id": "kamuilan-ff9b66e5c106",
+    "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-ad0036ae6070",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
+    "kategori": "iptal"
   },
   {
     "id": "kamuilan-34ca3498a100",
@@ -72,6 +84,24 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ebaf9ff29ba7",
+    "kurum": "GİRESUN ÜNİVERSİTESİ",
+    "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-63bf02c79ed4",
+    "kurum": "KAFKAS ÜNİVERSİTESİ",
+    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-da623ee91a68",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-b6010c591ea5",
     "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -87,18 +117,6 @@
     "id": "kamuilan-955781976f4e",
     "kurum": "ŞIRNAK ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-63bf02c79ed4",
-    "kurum": "KAFKAS ÜNİVERSİTESİ",
-    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-da623ee91a68",
-    "kurum": "BALIKESİR ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -138,12 +156,6 @@
     "kategori": "iptal"
   },
   {
-    "id": "kamuilan-d3dd939f4a02",
-    "kurum": "MERSİN ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
     "id": "kamuilan-2a19f6be0ce4",
     "kurum": "SİNOP ÜNİVERSİTESİ",
     "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
@@ -174,16 +186,22 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ff08d34ec598",
+    "kurum": "GİRESUN ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
+    "kategori": "iptal"
+  },
+  {
     "id": "kamuilan-4b0e37da197b",
     "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
     "baslik": "11 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-ff08d34ec598",
-    "kurum": "GİRESUN ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
+    "id": "kamuilan-54e4a1e19302",
+    "kurum": "AKDENİZ ÜNİVERSİTESİ",
+    "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
   },
   {
     "id": "kamuilan-88d74a5b2773",
@@ -195,12 +213,6 @@
     "id": "kamuilan-babebded52b6",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "4  ADET ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-54e4a1e19302",
-    "kurum": "AKDENİZ ÜNİVERSİTESİ",
-    "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -232,59 +244,5 @@
     "kurum": "GİRESUN ÜNİVERSİTESİ",
     "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-3f930a2de27f",
-    "kurum": "MERSİN ÜNİVERSİTESİ",
-    "baslik": "79 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-d566609c728b",
-    "kurum": "MERSİN ÜNİVERSİTESİ",
-    "baslik": "24 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-d2b7bc5f9f93",
-    "kurum": "İSTANBUL MEDENİYET ÜNİVERSİTESİ",
-    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-a7f0ff78abe1",
-    "kurum": "BARTIN ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
-    "id": "kamuilan-2f6c653cb27b",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-2979b001e8ca",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "3 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-3fd4b8511182",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-a7f8b2c2beec",
-    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
-    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 7 ADET ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-5d8ae753509a",
-    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
-    "baslik": "1  ADET ARAŞTIRMA GÖREVLİSİ İLAN İPTALİ",
-    "kategori": "iptal"
   }
 ]
