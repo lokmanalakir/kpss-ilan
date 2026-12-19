@@ -1,14 +1,14 @@
 [
   {
-    "id": "kamuilan-a38e5f3c53cf",
-    "kurum": "GAZİANTEP ÜNİVERSİTESİ",
-    "baslik": "40 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-17aa616880a9",
     "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
     "baslik": "18 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-a38e5f3c53cf",
+    "kurum": "GAZİANTEP ÜNİVERSİTESİ",
+    "baslik": "40 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -36,6 +36,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-b611ecf922df",
+    "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+    "baslik": "1 ADET ÖĞRETİM GÖREVLİSİ İLANI MAHKEME KARARINA İSTİNADEN İPTAL EDİLMİŞTİR.",
+    "kategori": "iptal"
+  },
+  {
     "id": "kamuilan-8a0114f5a921",
     "kurum": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
     "baslik": "64 ÖĞRETİM ÜYESİ ALACAK",
@@ -48,22 +54,10 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-b611ecf922df",
-    "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
-    "baslik": "1 ADET ÖĞRETİM GÖREVLİSİ İLANI MAHKEME KARARINA İSTİNADEN İPTAL EDİLMİŞTİR.",
-    "kategori": "iptal"
-  },
-  {
     "id": "kamuilan-ff9b66e5c106",
     "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-ad0036ae6070",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
   },
   {
     "id": "kamuilan-34ca3498a100",
@@ -186,12 +180,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-ff08d34ec598",
-    "kurum": "GİRESUN ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "kategori": "iptal"
-  },
-  {
     "id": "kamuilan-4b0e37da197b",
     "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
     "baslik": "11 ÖĞRETİM ÜYESİ ALACAK",
@@ -218,30 +206,6 @@
   {
     "id": "kamuilan-71892cc619a1",
     "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-a9048c2d375b",
-    "kurum": "BATMAN ÜNİVERSİTESİ",
-    "baslik": "9 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-9b6fa3deefc7",
-    "kurum": "KARADENİZ TEKNİK ÜNİVERSİTESİ",
-    "baslik": "54 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-5717a8fdc079",
-    "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
-    "baslik": "3 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-c0988320ab30",
-    "kurum": "GİRESUN ÜNİVERSİTESİ",
     "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   }
