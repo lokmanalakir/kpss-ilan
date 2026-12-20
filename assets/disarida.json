@@ -1,5 +1,17 @@
 [
   {
+    "id": "kamuilan-4d54e17c7ae6",
+    "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
+    "baslik": "95 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-8dbc08e22d5a",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-17aa616880a9",
     "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
     "baslik": "18 ÖĞRETİM ÜYESİ ALACAK",
@@ -15,12 +27,6 @@
     "id": "kamuilan-6a487bacd5e8",
     "kurum": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-8dbc08e22d5a",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -84,18 +90,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-63bf02c79ed4",
-    "kurum": "KAFKAS ÜNİVERSİTESİ",
-    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-da623ee91a68",
-    "kurum": "BALIKESİR ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-b6010c591ea5",
     "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -111,6 +105,18 @@
     "id": "kamuilan-955781976f4e",
     "kurum": "ŞIRNAK ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-63bf02c79ed4",
+    "kurum": "KAFKAS ÜNİVERSİTESİ",
+    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-da623ee91a68",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
