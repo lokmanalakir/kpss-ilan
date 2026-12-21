@@ -1,9 +1,45 @@
 [
   {
+    "id": "kamuilan-b9dd7dc20c2e",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-f31007cc6165",
+    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+    "baslik": "1 ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-8cfc77c26da8",
+    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-b2adab67986f",
+    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+    "baslik": "6 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-68cb114c2df3",
+    "kurum": "TARSUS ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-4d54e17c7ae6",
     "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
     "baslik": "95 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-3a69ebcf53f4",
+    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+    "baslik": "02.12.2026 TARİH VE 33448 SAYILI RESMİ GAZETE YAYIMLANAN 1 ADET ARAŞTIRMA GÖREVLİSİ KADROSUNUN İLAN İPTALİ",
+    "kategori": "iptal"
   },
   {
     "id": "kamuilan-8dbc08e22d5a",
@@ -207,12 +243,6 @@
     "id": "kamuilan-babebded52b6",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "4  ADET ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-71892cc619a1",
-    "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   }
 ]
