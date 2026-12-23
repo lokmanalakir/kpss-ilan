@@ -72,12 +72,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-68cb114c2df3",
-    "kurum": "TARSUS ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-8cfc77c26da8",
     "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -87,6 +81,12 @@
     "id": "kamuilan-b2adab67986f",
     "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-68cb114c2df3",
+    "kurum": "TARSUS ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
