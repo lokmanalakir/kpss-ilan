@@ -1,44 +1,5 @@
 [
   {
-    "id": "kamuilan-8d7b68d7bcfa",
-    "kurum": "İÇİŞLERİ BAKANLIĞI",
-    "baslik": "10 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
-    "kadro_sayisi": 10,
-    "ogrenimler": [
-      "lisans"
-    ],
-    "kpss_turu": null,
-    "taban_puan": 70.0,
-    "cinsiyet_sarti": null,
-    "sertifika_sartlari": [],
-    "il": null,
-    "nitelik_metni": null,
-    "basvuru_baslangic": "2027-03-26",
-    "son_basvuru": "2027-04-02",
-    "yayin_tarihi": "2026-12-25",
-    "kaynak": "kamuilan",
-    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
-    "durum": "aktif",
-    "kpss_turleri": [
-      "P4",
-      "P33"
-    ],
-    "kadro_cesitli": false,
-    "sertifika_ipucu": [],
-    "iller": [],
-    "en_erken_dogum_yili": null,
-    "kpss_disi": false,
-    "bolum_sarti": true,
-    "bicim": "C",
-    "ek_sartlar": [
-      "Boy/kilo şartı olabilir"
-    ],
-    "ehliyet_suresi_yil": null,
-    "boy_min_erkek": null,
-    "boy_min_kadin": null,
-    "kadrolar": []
-  },
-  {
     "id": "kamuilan-bae3cf62627e",
     "kurum": "İÇİŞLERİ BAKANLIĞI",
     "baslik": "15 İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI ALACAK",
@@ -98,6 +59,45 @@
     "durum": "aktif",
     "kpss_turleri": [
       "P9"
+    ],
+    "kadro_cesitli": false,
+    "sertifika_ipucu": [],
+    "iller": [],
+    "en_erken_dogum_yili": null,
+    "kpss_disi": false,
+    "bolum_sarti": true,
+    "bicim": "C",
+    "ek_sartlar": [
+      "Boy/kilo şartı olabilir"
+    ],
+    "ehliyet_suresi_yil": null,
+    "boy_min_erkek": null,
+    "boy_min_kadin": null,
+    "kadrolar": []
+  },
+  {
+    "id": "kamuilan-78fe8aa8ae31",
+    "kurum": "İÇİŞLERİ BAKANLIĞI",
+    "baslik": "20 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
+    "kadro_sayisi": 20,
+    "ogrenimler": [
+      "lisans"
+    ],
+    "kpss_turu": null,
+    "taban_puan": 70.0,
+    "cinsiyet_sarti": null,
+    "sertifika_sartlari": [],
+    "il": null,
+    "nitelik_metni": null,
+    "basvuru_baslangic": "2027-03-29",
+    "son_basvuru": "2027-04-02",
+    "yayin_tarihi": "2026-12-25",
+    "kaynak": "kamuilan",
+    "kaynak_url": "https://kamuilan.sbb.gov.tr/",
+    "durum": "aktif",
+    "kpss_turleri": [
+      "P4",
+      "P33"
     ],
     "kadro_cesitli": false,
     "sertifika_ipucu": [],
