@@ -24,6 +24,18 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-3241124c282e",
+    "kurum": "ANADOLU ÜNİVERSİTESİ",
+    "baslik": "12 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-08f0029ef722",
+    "kurum": "ANADOLU ÜNİVERSİTESİ",
+    "baslik": "10  ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-c63bbbb6a2a4",
     "kurum": "ARDAHAN ÜNİVERSİTESİ",
     "baslik": "10 ÖĞRETİM ELEMANI ALACAK",
@@ -312,6 +324,18 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-9e836a0ac66a",
+    "kurum": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-9cc924e443de",
+    "kurum": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-3c895cb732e3",
     "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ELEMANI ALACAK",
@@ -339,6 +363,18 @@
     "id": "kamuilan-e6ace7fd0e4b",
     "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
     "baslik": "ÖĞRETİM ÜYESİ ve ÖĞRETİM ELEMANI ALIMI İLANI",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-2620c3a11d96",
+    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+    "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-2fb03fd3aab0",
+    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -414,6 +450,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-3268831b1511",
+    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI",
+    "kategori": "iptal"
+  },
+  {
     "id": "kamuilan-188bd5b42233",
     "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
     "baslik": "21 ÖĞRETİM ÜYESİ ALACAK",
@@ -430,12 +472,6 @@
     "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "5 ADET ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-3268831b1511",
-    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-    "baslik": "ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI",
-    "kategori": "iptal"
   },
   {
     "id": "kamuilan-27dc498169bb",
@@ -630,15 +666,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-df1f273674f2",
-    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-    "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-b09f63b1eff6",
     "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
     "baslik": "22 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-df1f273674f2",
+    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
     "kategori": "akademik"
   },
   {
