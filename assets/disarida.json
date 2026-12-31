@@ -12,6 +12,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-bbd662af0af5",
+    "kurum": "GÜMÜŞHANE ÜNİVERSİTESİ",
+    "baslik": "GÜMÜŞHANE ÜNİVERSİTESİ 2 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-5afb9e0ee20b",
     "kurum": "HAKKARİ ÜNİVERSİTESİ",
     "baslik": "27 ÖĞRETİM ELEMANI ALACAK",
@@ -36,15 +42,21 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-52515ffcb1f7",
+    "kurum": "YALOVA ÜNİVERSİTESİ",
+    "baslik": "55 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-e32211d96e13",
     "kurum": "YALOVA ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-52515ffcb1f7",
-    "kurum": "YALOVA ÜNİVERSİTESİ",
-    "baslik": "55 ÖĞRETİM ELEMANI ALACAK",
+    "id": "kamuilan-39329c4dac96",
+    "kurum": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+    "baslik": "119 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -60,9 +72,27 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-c50953df7f37",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ELEMANI ALIM İLANI (2026.03) - DÜZELTME",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-309502d23e2a",
     "kurum": "İZMİR BAKIRÇAY ÜNİVERSİTESİ",
     "baslik": "45  ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-75789284e862",
+    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+    "baslik": "2  ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-dcbcd1619438",
+    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+    "baslik": "31 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -72,9 +102,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-dcbcd1619438",
-    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
-    "baslik": "31 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-63549fd54cfb",
+    "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-9096901d098e",
+    "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+    "baslik": "2 ARAŞTIRMA GÖREVLİSİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -102,12 +138,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-dff31ba9f5c6",
-    "kurum": "TARSUS ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-c847488b7799",
     "kurum": "TRABZON ÜNİVERSİTESİ",
     "baslik": "46 ÖĞRETİM ÜYESİ ALACAK",
@@ -132,21 +162,21 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-b7359670ebbc",
-    "kurum": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-36ae7e747130",
     "kurum": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-c2f7e8bd29b1",
-    "kurum": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
-    "baslik": "20 ÖĞRETİM ELEMANI ALACAK",
+    "id": "kamuilan-b7359670ebbc",
+    "kurum": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-dff31ba9f5c6",
+    "kurum": "TARSUS ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -156,9 +186,9 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-381003606901",
-    "kurum": "ANADOLU ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-c2f7e8bd29b1",
+    "kurum": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+    "baslik": "20 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -198,6 +228,24 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-381003606901",
+    "kurum": "ANADOLU ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-1f69d005522c",
+    "kurum": "SİVAS CUMHURİYET ÜNİVERSİTESİ",
+    "baslik": "105 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-e2a63a899458",
+    "kurum": "SİVAS CUMHURİYET ÜNİVERSİTESİ",
+    "baslik": "25 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-4eb9be7c061e",
     "kurum": "ÇUKUROVA ÜNİVERSİTESİ",
     "baslik": "68 ÖĞRETİM ELEMANI ALACAK",
@@ -219,6 +267,18 @@
     "id": "kamuilan-0649da8ac1ff",
     "kurum": "ERCİYES ÜNİVERSİTESİ",
     "baslik": "139 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-2f1c7a103b73",
+    "kurum": "ERCİYES ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-7968f60d39cd",
+    "kurum": "ERCİYES ÜNİVERSİTESİ",
+    "baslik": "5  ARAŞTIRMA GÖREVLİSİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -414,6 +474,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-2202561fb9a3",
+    "kurum": "PAMUKKALE ÜNİVERSİTESİ",
+    "baslik": "9 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-dbe7e361e140",
     "kurum": "BATMAN ÜNİVERSİTESİ",
     "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
@@ -480,33 +546,21 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-78cd29644cf2",
-    "kurum": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
-    "baslik": "30 ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-a4b8a25d3136",
     "kurum": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
     "baslik": "3 ARAŞTIRMA GÖREVLİSİ ALACAK",
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-78cd29644cf2",
+    "kurum": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
+    "baslik": "30 ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-9a50c13ff5b2",
     "kurum": "SİİRT ÜNİVERSİTESİ",
     "baslik": "24 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-ecf4f1e94ced",
-    "kurum": "KOCAELİ ÜNİVERSİTESİ",
-    "baslik": "25 ÖĞRETİM  ÜYESİ VE ÖĞRETİM GÖREVLİSİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-a8df401b6ab0",
-    "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
-    "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -588,9 +642,27 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ecf4f1e94ced",
+    "kurum": "KOCAELİ ÜNİVERSİTESİ",
+    "baslik": "25 ÖĞRETİM  ÜYESİ VE ÖĞRETİM GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-a8df401b6ab0",
+    "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+    "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-df4ca596cd30",
     "kurum": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
     "baslik": "1  ADET ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-3dbbaf2cddf2",
+    "kurum": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
+    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -624,15 +696,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-3dbbaf2cddf2",
-    "kurum": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
-    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-94a0adeee5f2",
     "kurum": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ",
     "baslik": "16  ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-e7715289209f",
+    "kurum": "GALATASARAY ÜNİVERSİTESİ",
+    "baslik": "2 ÖĞRETİM GÖREVLİSİ VE 1 ARAŞTIRMA GÖREVLİSİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -654,18 +726,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-254747513947",
-    "kurum": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
-    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-be670a253224",
-    "kurum": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
-    "baslik": "3 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-b15b859cd273",
     "kurum": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
     "baslik": "11 ÖĞRETİM ÜYESİ ALACAK",
@@ -675,6 +735,18 @@
     "id": "kamuilan-7717a9675ceb",
     "kurum": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
     "baslik": "4 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-be670a253224",
+    "kurum": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+    "baslik": "3 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-254747513947",
+    "kurum": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -744,6 +816,24 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-795370d22916",
+    "kurum": "AMASYA ÜNİVERSİTESİ",
+    "baslik": "73 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-a2fde88623d2",
+    "kurum": "AMASYA ÜNİVERSİTESİ",
+    "baslik": "8 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-7d27c9480035",
+    "kurum": "TÜRK-ALMAN ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-9d2a18e25ce5",
     "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "29 ÖĞRETİM ELEMANI ALACAK",
@@ -762,21 +852,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-d6401b5a5e8a",
-    "kurum": "MİLLİ SAVUNMA ÜNİVERSİTESİ",
-    "baslik": "9 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-d9a8492c4ead",
     "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
     "baslik": "69 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-6b98183c55a7",
-    "kurum": "UŞAK ÜNİVERSİTESİ",
-    "baslik": "43 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-d6401b5a5e8a",
+    "kurum": "MİLLİ SAVUNMA ÜNİVERSİTESİ",
+    "baslik": "9 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -798,15 +882,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-01305c424eca",
-    "kurum": "DÜZCE ÜNİVERSİTESİ",
-    "baslik": "10 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-6b98183c55a7",
+    "kurum": "UŞAK ÜNİVERSİTESİ",
+    "baslik": "43 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-016a2a4676a2",
-    "kurum": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "id": "kamuilan-01305c424eca",
+    "kurum": "DÜZCE ÜNİVERSİTESİ",
+    "baslik": "10 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -834,6 +918,24 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ddd323c52622",
+    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
+    "baslik": "6 ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-bd6348af273c",
+    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
+    "baslik": "26 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-cb4ae850d421",
+    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM GÖREVLİSİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-fa37fcf163ba-2",
     "kurum": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
@@ -846,21 +948,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-ddd323c52622",
-    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
-    "baslik": "6 ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "id": "kamuilan-016a2a4676a2",
+    "kurum": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-cb4ae850d421",
-    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM GÖREVLİSİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-bd6348af273c",
-    "kurum": "KIRIKKALE ÜNİVERSİTESİ",
-    "baslik": "26 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kamuilan-351a43416a8b",
+    "kurum": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
+    "baslik": "78 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -876,15 +972,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-351a43416a8b",
-    "kurum": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
-    "baslik": "78 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-485798b08145",
     "kurum": "AFYON KOCATEPE ÜNİVERSİTESİ",
     "baslik": "12 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-c570d14c82c1",
+    "kurum": "AFYON KOCATEPE ÜNİVERSİTESİ",
+    "baslik": "41 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -897,12 +993,6 @@
     "id": "kamuilan-a3c141d4fa6c",
     "kurum": "ARTVİN ÇORUH ÜNİVERSİTESİ",
     "baslik": "13 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-c570d14c82c1",
-    "kurum": "AFYON KOCATEPE ÜNİVERSİTESİ",
-    "baslik": "41 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -927,18 +1017,6 @@
     "id": "kamuilan-936dbc79385d",
     "kurum": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
     "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-347f5f7620e2",
-    "kurum": "HACETTEPE ÜNİVERSİTESİ",
-    "baslik": "111 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-eb6f98d9a02d",
-    "kurum": "HACETTEPE ÜNİVERSİTESİ",
-    "baslik": "42 ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1014,6 +1092,18 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-347f5f7620e2",
+    "kurum": "HACETTEPE ÜNİVERSİTESİ",
+    "baslik": "111 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-eb6f98d9a02d",
+    "kurum": "HACETTEPE ÜNİVERSİTESİ",
+    "baslik": "42 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-b76592b22a8a",
     "kurum": "FIRAT ÜNİVERSİTESİ",
     "baslik": "55 ÖĞRETİM ELEMANI ALACAK",
@@ -1086,18 +1176,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-2fb03fd3aab0",
-    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
-    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-2620c3a11d96",
-    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
-    "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-688c3041149b",
     "kurum": "KONYA TEKNİK ÜNİVERSİTESİ",
     "baslik": "6  ÖĞRETİM ELEMANI ALACAK",
@@ -1113,6 +1191,18 @@
     "id": "kamuilan-597e14eece37",
     "kurum": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
     "baslik": "21 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-2fb03fd3aab0",
+    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-2620c3a11d96",
+    "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+    "baslik": "8 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1140,15 +1230,15 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-9e836a0ac66a",
-    "kurum": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
-    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-9cc924e443de",
     "kurum": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
     "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-9e836a0ac66a",
+    "kurum": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1230,6 +1320,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-392aca54f094",
+    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ",
+    "baslik": "12 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-bfc51bcac1f2",
     "kurum": "EGE ÜNİVERSİTESİ",
     "baslik": "4 ÖĞRETİM ELEMANI ALACAK",
@@ -1239,12 +1335,6 @@
     "id": "kamuilan-0450809396e6",
     "kurum": "EGE ÜNİVERSİTESİ",
     "baslik": "77 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-392aca54f094",
-    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ",
-    "baslik": "12 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1272,6 +1362,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-ccafcb4a1960",
+    "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
+    "baslik": "46 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-27dc498169bb",
     "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
     "baslik": "107 ÖĞRETİM ÜYESİ ALACAK",
@@ -1281,12 +1377,6 @@
     "id": "kamuilan-0160bdcce977",
     "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
     "baslik": "10 ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-ccafcb4a1960",
-    "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
-    "baslik": "46 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1368,24 +1458,6 @@
     "kategori": "akademik"
   },
   {
-    "id": "kamuilan-9b696cad6372",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-dce4c481325c",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5  ADET ÖĞRETİM ELEMANI ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-04f9c72b2859",
-    "kurum": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
-    "baslik": "28 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
     "id": "kamuilan-c1ba7cb5f497",
     "kurum": "DÜZCE ÜNİVERSİTESİ",
     "baslik": "42 ÖĞRETİM ÜYESİ ALACAK",
@@ -1395,6 +1467,24 @@
     "id": "kamuilan-9f363a870c90",
     "kurum": "DÜZCE ÜNİVERSİTESİ",
     "baslik": "6  ÖĞRETİM ELEMANI ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-04f9c72b2859",
+    "kurum": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
+    "baslik": "28 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-9b696cad6372",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
+    "id": "kamuilan-dce4c481325c",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5  ADET ÖĞRETİM ELEMANI ALACAK",
     "kategori": "akademik"
   },
   {
@@ -1458,6 +1548,12 @@
     "kategori": "akademik"
   },
   {
+    "id": "kamuilan-724baf06082c",
+    "kurum": "ANADOLU ÜNİVERSİTESİ",
+    "baslik": "30 ÖĞRETİM ÜYESİ ALACAK",
+    "kategori": "akademik"
+  },
+  {
     "id": "kamuilan-e59fe857a61b",
     "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
     "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
@@ -1467,12 +1563,6 @@
     "id": "kamuilan-e94f5e2dc8f7",
     "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
     "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
-    "kategori": "akademik"
-  },
-  {
-    "id": "kamuilan-724baf06082c",
-    "kurum": "ANADOLU ÜNİVERSİTESİ",
-    "baslik": "30 ÖĞRETİM ÜYESİ ALACAK",
     "kategori": "akademik"
   },
   {
